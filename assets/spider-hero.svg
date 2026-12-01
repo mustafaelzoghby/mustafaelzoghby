@@ -61,7 +61,7 @@
     <circle cx="18" cy="14" r="4" fill="#ef4444">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="2">EARTH-616 // SPIDER-DEV</text>
+    <text x="32" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="2">SPIDER-DEV // ARCHITECT</text>
 
     <!-- Main Name with Spider-Verse Chromatic Offset -->
     <text x="-2" y="96" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="900" fill="#ef4444" opacity="0.65" letter-spacing="-1">MUSTAFA MAHMOUD</text>
