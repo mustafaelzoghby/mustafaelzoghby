@@ -1,242 +1,116 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mustafa%20Mahmoud&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20%7C%20Mobile%20Developer%20%7C%20Problem%20Solver&descAlignY=56&descSize=20&descColor=aaaaaa"/>
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-hero.svg" width="100%" alt="Mustafa Mahmoud Spider-Dev Banner"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&width=750&height=110&lines=👋+Hey%2C+I'm+Mustafa+Mahmoud+Elzoghby!;🚀+Full-Stack+%26+Mobile+Developer;💡+Turning+Ideas+Into+Reality+✨)](https://git.io/typing-svg)
+<br/><br/>
 
-<br/>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="600" alt="Coding GIF"/>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=EF4444&center=true&vCenter=true&multiline=true&width=780&height=95&lines=Friendly+Neighborhood+Full-Stack+%26+Flutter+Developer;Weaving+MERN+%C2%B7+Next.js+%C2%B7+Three.js+%C2%B7+Flutter+Experiences;With+Great+Code+Comes+Great+Responsibility)](https://mustafa-mahmoud.vercel.app/)
 
 <p align="center">
   <a href="https://mustafa-mahmoud.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Spider--Portfolio-EF4444?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>&nbsp;
   <a href="https://www.linkedin.com/in/mustafa-mahmoud-4a38643b9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://www.facebook.com/mouustafa23" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://www.instagram.com/mouustafa_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>&nbsp;
   <a href="mailto:mustafaelzoghby7@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>&nbsp;
+  <a href="https://wa.me/201093421310" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/mustafaelzoghby?label=Followers&style=flat-square&color=58a6ff"/>
+  <img src="https://img.shields.io/github/followers/mustafaelzoghby?label=Followers&style=flat-square&color=EF4444"/>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Focus-Full_Stack_Dev-brightgreen?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Earth--616-Cairo%2C_Egypt-2563EB?style=flat-square"/>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Location-Cairo_%F0%9F%87%AA%F0%9F%87%AC-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Suit-Full--Stack_%26_Flutter-DC2626?style=flat-square"/>
   &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=mustafaelzoghby&label=Profile+Views&color=58A6FF&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mustafaelzoghby&label=Web+Signals&color=EF4444&style=flat-square" alt="Profile Views"/>
 </p>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-divider.svg" width="100%" alt="divider"/>
 
-## 🧠 About Me
+## 🕸️ Secret Identity // `spider-dev.ts`
 
 ```typescript
-const mustafa: Developer = {
-  name:       "Mustafa Mahmoud",
-  location:   "Cairo, Egypt 🇪🇬",
-  role:       "Full-Stack & Mobile Developer",
-  company:    "@Transpect",
-  portfolio:  "https://mustafa-mahmoud.vercel.app",
-  email:      "mustafaelzoghby7@gmail.com",
-
-  expertise: [
-    "Full-Stack Web Development  (React · Next.js · Node.js · PHP)",
-    "Cross-Platform Mobile Apps  (Flutter · Dart · Firebase)",
-    "RESTful API Design & Integration",
-    "Payment Gateway Integration  (Paymob)",
-    "Database Architecture  (MongoDB · MySQL · PostgreSQL)",
-    "Cloud Deployment & DevOps   (Vercel · Hostinger · Docker)",
-  ],
-
-  currentlyLearning: ["System Design", "Microservices", "AWS Cloud"],
-  available:         true,   // open for freelance & collaborations
-  funFact:           "I debug with console.log and I'm proud of it 😄",
+const mustafa: SpiderDeveloper = {
+  alias:             "Spider-Dev // Earth-616",
+  name:              "Mustafa Mahmoud",
+  base:              "Cairo, Egypt",
+  suitStack:         ["React · Next.js · Node.js", "Flutter · Dart · Firebase", "Three.js · WebGL"],
+  portfolio:         "https://mustafa-mahmoud.vercel.app",
+  spiderSignal:      "mustafaelzoghby7@gmail.com",
+  missionsCompleted: "15+ Production Apps Deployed",
+  openForMissions:   true,
+  motto:             "With great code comes great responsibility.",
 };
 ```
 
----
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-divider.svg" width="100%" alt="divider"/>
 
-## 🛠️ Complete Tech Stack
+## ⚡ Karen HUD // GitHub Telemetry & Streak
 
 <div align="center">
 
-### 💻 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-stats.svg" width="100%" alt="Karen HUD GitHub Telemetry"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=mustafaelzoghby&background=050508&border=EF4444&stroke=2563EB&ring=EF4444&fire=EF4444&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=EF4444&sideLabels=38BDF8&dates=94A3B8&hide_border=false" width="72%" alt="GitHub Streak"/>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-divider.svg" width="100%" alt="divider"/>
+
+## 🛠️ Web-Shooter Tech Arsenal
+
+<div align="center">
+
+### 💻 Languages & Core
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### 🎨 Frontend
+### 🌐 Full-Stack & 3D Web
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-
-### ⚙️ Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP_Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 📱 Mobile
+### 📱 Mobile, Databases & Cloud
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### 🗄️ Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase_DB-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### 🛠️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-divider.svg" width="100%" alt="divider"/>
 
-## 📊 GitHub Statistics
+## 🚀 Featured Multiverse Missions
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mustafaelzoghby&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafaelzoghby&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="49%" alt="Top Languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=mustafaelzoghby&theme=tokyonight&hide_border=true&fire=FF6B35&ring=58A6FF&currStreakLabel=58A6FF" width="70%" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mustafaelzoghby&theme=tokyo-night&hide_border=true&custom_title=Mustafa's%20Contribution%20Graph" width="100%" alt="Contribution Activity Graph"/>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/output/github-snake.svg"/>
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/output/ocean.gif" width="100%"/>
-  </picture>
-</div>
-
----
-
-## 🚀 Selected Projects
-
-<div align="center">
-
-### 🌐 Full-Stack Web Projects
-| Project Name | Stack | Core Highlights | Repository |
+| Mission | Dimension / Stack | Highlights | Portal |
 |---|---|---|---|
-| Fast Food Restaurant | HTML, CSS, JS | Responsive restaurant website with modern UI | [GitHub 🔗](https://github.com/mustafaelzoghby/fast-food) |
-| Mohamed Elzoghpy Portfolio | HTML, CSS, JS | Media buyer portfolio with smooth animations | [GitHub 🔗](https://github.com/mustafaelzoghby/mohamed-elzoghpy) |
-
-### 📱 Mobile Projects
-| Project Name | Stack | Core Highlights | Repository |
-|---|---|---|---|
-| Flutter Apps | Flutter, Dart, Firebase | Cross-platform iOS & Android apps | [GitHub 🔗](https://github.com/mustafaelzoghby) |
-
-</div>
-
----
-
-## 🚀 What I Build
-
-<div align="center">
-
-| 🧩 Domain | 🛠️ Technologies | ⚡ Capabilities |
-|:---:|:---:|:---:|
-| 🌐 **Full-Stack Web** | React, Next.js, Node.js, PHP | SPA · SSR · REST APIs |
-| 📱 **Mobile Apps** | Flutter, Dart, Firebase | iOS & Android |
-| 🔐 **Auth Systems** | JWT, Firebase Auth, OAuth | Secure sessions |
-| 🛒 **E-Commerce** | Paymob integration | Payment processing |
-| 🗄️ **Database Design** | MongoDB, MySQL, PostgreSQL | Scalable schemas |
-| 🚢 **Deployment** | Vercel, Hostinger, Docker | CI/CD pipelines |
-| 🎨 **UI/UX** | Tailwind, Framer Motion, Figma | Responsive design |
-
-</div>
-
----
-
-## 🏅 Achievements & Highlights
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║  🏆  Full-Stack & Mobile Developer at @Transpect             ║
-║  🌍  Portfolio: mustafa-mahmoud.vercel.app                   ║
-║  💳  Paymob Payment Gateway — Production Integration         ║
-║  🔐  JWT & Firebase Auth across multiple platforms           ║
-║  📱  Cross-platform Mobile Apps (Flutter — iOS & Android)    ║
-║  🚀  10+ Production Apps deployed on Vercel & Hostinger      ║
-║  🗄️  Scalable DB design with MongoDB, MySQL, PostgreSQL      ║
-║  🤝  Open to Collaborations & Freelance Opportunities        ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-<a href="https://mustafa-mahmoud.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/mustafa-mahmoud-4a38643b9/" target="_blank">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>&nbsp;
-<a href="mailto:mustafaelzoghby7@gmail.com">
-  <img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-> 💬 *"Code is not just syntax — it's the art of solving real problems elegantly."*
+| **Spider-Verse 3D Portfolio** | React 19, Three.js, Framer Motion | Interactive 3D Spider-Man Avatar & Live Web Physics | [Live](https://mustafa-mahmoud.vercel.app/) |
+| **DevMetrics AI** | Next.js 16, TypeScript, Gemini AI, Prisma | Full-Stack SaaS GitHub Analytics & AI Review | [Repo](https://github.com/mustafaelzoghby/devmetrics-ai) |
+| **ELZOGHBY STORE 3D** | Next.js 16, React Three Fiber | 3D Immersive E-Commerce Experience | [Repo](https://github.com/mustafaelzoghby/elzoghby-store) |
+| **Yapp E2EE Chat** | Next.js, FastAPI, WebSockets, Web Crypto | End-to-End Encrypted Real-Time Messaging | [Repo](https://github.com/mustafaelzoghby/yapp-chat) |
+| **Job Tracker** | Next.js 14, Clean Architecture, Prisma | Tech-Agnostic Ports & Adapters Tracker | [Repo](https://github.com/mustafaelzoghby/job-tracker) |
+| **Evently & Islami Apps** | Flutter, Dart, Firebase, BLoC/Provider | Production Cross-Platform Mobile Apps | [Evently](https://github.com/mustafaelzoghby/evently_app) · [Islami](https://github.com/mustafaelzoghby/islami_app) |
 
 <br/>
 
-⭐ **If you find my work interesting, consider giving a star to my repositories!** ⭐
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mustafaelzoghby/mustafaelzoghby/main/assets/spider-footer.svg" width="100%" alt="Spider-Dev Footer"/>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
