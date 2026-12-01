@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/>
+      <stop offset="55%" stop-color="#0a0a14"/>
+      <stop offset="100%" stop-color="#050508"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="20%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="85%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="halftone" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.1" fill="#ef4444" opacity="0.16"/>
+      <circle cx="13" cy="13" r="1.1" fill="#38bdf8" opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Glows -->
+  <rect width="1200" height="340" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#halftone)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#redGlow)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#blueGlow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="19" stroke="url(#accentBar)" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Top-Left Spider Web -->
+  <g stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1">
+    <line x1="0" y1="0" x2="290" y2="55"/>
+    <line x1="0" y1="0" x2="245" y2="145"/>
+    <line x1="0" y1="0" x2="170" y2="220"/>
+    <line x1="0" y1="0" x2="80" y2="275"/>
+    <path d="M70 13 Q55 44 22 65"/>
+    <path d="M135 25 Q105 84 42 128"/>
+    <path d="M200 38 Q155 124 62 192"/>
+    <path d="M265 50 Q205 162 80 250"/>
+  </g>
+
+  <!-- Bottom-Right Spider Web -->
+  <g stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.1">
+    <line x1="1200" y1="340" x2="920" y2="285"/>
+    <line x1="1200" y1="340" x2="965" y2="195"/>
+    <line x1="1200" y1="340" x2="1040" y2="120"/>
+    <line x1="1200" y1="340" x2="1125" y2="65"/>
+    <path d="M1130 326 Q1145 294 1178 274"/>
+    <path d="M1060 312 Q1090 252 1156 212"/>
+    <path d="M990 299 Q1038 212 1134 150"/>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(68, 74)">
+    <!-- Pill Badge -->
+    <rect x="0" y="0" width="275" height="28" rx="14" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-opacity="0.5"/>
+    <circle cx="18" cy="14" r="4" fill="#ef4444">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fca5a5" letter-spacing="2">EARTH-616 // SPIDER-DEV</text>
+
+    <!-- Main Name with Spider-Verse Chromatic Offset -->
+    <text x="-2" y="96" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="900" fill="#ef4444" opacity="0.65" letter-spacing="-1">MUSTAFA MAHMOUD</text>
+    <text x="2" y="96" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="900" fill="#38bdf8" opacity="0.65" letter-spacing="-1">MUSTAFA MAHMOUD</text>
+    <text x="0" y="96" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="58" font-weight="900" fill="#f8fafc" letter-spacing="-1">MUSTAFA MAHMOUD</text>
+
+    <!-- Accent Underline -->
+    <rect x="0" y="114" width="380" height="3.5" rx="2" fill="url(#accentBar)"/>
+
+    <!-- Role Subtitle -->
+    <text x="0" y="152" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#e2e8f0" letter-spacing="0.5">
+      Full-Stack MERN &amp; Flutter Architect
+    </text>
+    <text x="0" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#94a3b8">
+      React · Next.js · Node.js · Flutter · Three.js · AI Systems · Cairo, Egypt
+    </text>
+  </g>
+
+  <!-- Right Swinging Spider Emblem + Spider-Sense -->
+  <g transform="translate(1015, 0)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-6 0 0; 6 0 0; -6 0 0" dur="4.2s" repeatCount="indefinite"/>
+      <!-- Silk Thread -->
+      <line x1="0" y1="0" x2="0" y2="128" stroke="#e2e8f0" stroke-opacity="0.55" stroke-width="1.6"/>
+
+      <!-- Spider-Sense Aura Rings -->
+      <circle cx="0" cy="175" r="76" stroke="#ef4444" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 6">
+        <animate attributeName="r" values="72;84;72" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.5;0.15;0.5" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="175" r="60" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="5 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 175" to="360 0 175" dur="14s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Spider-Man Mask Badge -->
+      <circle cx="0" cy="175" r="46" fill="#dc2626" stroke="#09090b" stroke-width="3"/>
+      <!-- Mask Webbing -->
+      <g stroke="#09090b" stroke-opacity="0.55" stroke-width="1.2">
+        <line x1="0" y1="129" x2="0" y2="221"/>
+        <line x1="-46" y1="175" x2="46" y2="175"/>
+        <line x1="-32" y1="143" x2="32" y2="207"/>
+        <line x1="32" y1="143" x2="-32" y2="207"/>
+        <circle cx="0" cy="175" r="16" fill="none"/>
+        <circle cx="0" cy="175" r="30" fill="none"/>
+      </g>
+      <!-- Iconic White Spider Eyes -->
+      <path d="M-30 165 Q-14 162 -6 177 Q-19 185 -30 165 Z" fill="#09090b"/>
+      <path d="M-26 167 Q-15 165 -9 175 Q-18 180 -26 167 Z" fill="#ffffff"/>
+      <path d="M30 165 Q14 162 6 177 Q19 185 30 165 Z" fill="#09090b"/>
+      <path d="M26 167 Q15 165 9 175 Q18 180 26 167 Z" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>
