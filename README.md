@@ -16,7 +16,7 @@
   <a href="mailto:mustafaelzoghby7@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>&nbsp;
-  <a href="https://wa.me/201093421310" target="_blank">
+  <a href="https://wa.me/201063636663" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
@@ -24,7 +24,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/mustafaelzoghby?label=Followers&style=flat-square&color=EF4444"/>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Earth--616-Cairo%2C_Egypt-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cairo%2C_Egypt-Remote_%26_On--Site-2563EB?style=flat-square"/>
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Suit-Full--Stack_%26_Flutter-DC2626?style=flat-square"/>
   &nbsp;&nbsp;
@@ -39,9 +39,10 @@
 
 ```typescript
 const mustafa: SpiderDeveloper = {
-  alias:             "Spider-Dev // Earth-616",
+  alias:             "Spider-Dev",
   name:              "Mustafa Mahmoud",
-  base:              "Cairo, Egypt",
+  base:              "Cairo, Egypt (Remote & On-Site)",
+  phone:             "+20 106 363 6663 / +20 109 342 1310",
   suitStack:         ["React · Next.js · Node.js", "Flutter · Dart · Firebase", "Three.js · WebGL"],
   portfolio:         "https://mustafa-mahmoud.vercel.app",
   spiderSignal:      "mustafaelzoghby7@gmail.com",
