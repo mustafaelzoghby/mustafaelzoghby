@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" fill="none">
+  <defs>
+    <linearGradient id="webLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ef4444" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="20" x2="1180" y2="20" stroke="url(#webLine)" stroke-width="1.6"/>
+  <circle cx="600" cy="20" r="10" fill="#050508" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="600" cy="20" r="4" fill="#ef4444">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
