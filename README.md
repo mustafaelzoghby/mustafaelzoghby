@@ -6,10 +6,10 @@
 <!-- Intro: Floating Profile Frame + Typing Animation + Badges -->
 <table align="center" border="0">
   <tr>
-    <td align="center" valign="middle" width="40%">
-      <a href="https://github.com/mustafaelzoghby"><img src="assets/profile-frame.svg" width="320" alt="Mustafa Mahmoud" /></a>
+    <td align="center" valign="middle" width="44%">
+      <a href="https://github.com/mustafaelzoghby"><img src="assets/profile-frame.svg" width="370" alt="Mustafa Mahmoud" /></a>
     </td>
-    <td align="left" valign="middle" width="60%">
+    <td align="left" valign="middle" width="56%">
       <h2>Hello! 👋 I'm Mustafa Mahmoud</h2>
       <a href="https://mustafa-mahmoud.vercel.app/">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=38BDF8&width=500&height=45&lines=Full-Stack+MERN+%26+Next.js+Architect+%F0%9F%9A%80;Flutter+%26+Cross-Platform+Builder+%F0%9F%93%B1;Three.js+%26+Interactive+3D+Web+%F0%9F%95%B8%EF%B8%8F;With+Great+Code+Comes+Great+Responsibility+%E2%9A%A1" alt="Typing SVG" />
@@ -46,54 +46,6 @@ const mustafa: SpiderDeveloper = {
   motto:             "With great code comes great responsibility.",
 };
 ```
-
-<p align="center">
-  <img src="assets/spider-divider.svg" width="100%" alt="divider" />
-</p>
-
-## 🕷️ Spider-Dev Arena
-
-<p align="center"><i>Solve today's engineering puzzle right from my profile! A GitHub Actions bot grades your answer and puts you on the Hall of Fame 🏆</i></p>
-
-<!--ARENA:START-->
-<p align="center">
-  <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%20"><img src="assets/arena-card.svg?v=e24ed7af" width="100%" alt="Today's Spider-Dev Challenge" /></a>
-</p>
-
-<details><summary>💡 <b>Hint 1</b> (click to reveal)</summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;A stack is LIFO: the last element pushed is the first one popped.
-
-</details>
-
-<details><summary>💡 <b>Hint 2</b> (click to reveal)</summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;Trace step-by-step: after push(3) and pop(), the stack holds [1, 2].
-
-</details>
-
-<details><summary>💡 <b>Hint 3</b> (click to reveal)</summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;push(4) then two pops removes 4 and 2, leaving a single element.
-
-</details>
-
-<p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue — just press "Submit new issue".</b></p>
-
-<p align="center">
-  <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%201"><img src="https://img.shields.io/badge/A-1-0f172a?style=for-the-badge&labelColor=ef4444" alt="Option A: 1" /></a>
-  <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%202"><img src="https://img.shields.io/badge/B-2-0f172a?style=for-the-badge&labelColor=ef4444" alt="Option B: 2" /></a>
-  <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%203"><img src="https://img.shields.io/badge/C-3-0f172a?style=for-the-badge&labelColor=ef4444" alt="Option C: 3" /></a>
-  <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%204"><img src="https://img.shields.io/badge/D-4-0f172a?style=for-the-badge&labelColor=ef4444" alt="Option D: 4" /></a>
-</p>
-
-<p align="center"><sub>Prefer typing? <a href="https://github.com/mustafaelzoghby/mustafaelzoghby/issues/new?title=arena%3A%20p1&body=Answer%3A%20">Answer manually</a>. The Spider-Dev bot grades your answer within a minute!</sub></p>
-
-<p align="center">
-  <a href="https://github.com/mustafaelzoghby"><img src="assets/arena-board.svg?v=67f99ab5" width="100%" alt="Spider-Dev Hall of Fame" /></a>
-</p>
-
-<!--ARENA:END-->
 
 <p align="center">
   <img src="assets/spider-divider.svg" width="100%" alt="divider" />
