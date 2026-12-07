@@ -6,10 +6,10 @@
 <!-- Intro: Floating Profile Frame + Typing Animation + Badges -->
 <table align="center" border="0">
   <tr>
-    <td align="center" valign="middle" width="44%">
-      <a href="https://github.com/mustafaelzoghby"><img src="assets/profile-frame.svg" width="370" alt="Mustafa Mahmoud" /></a>
+    <td align="center" valign="middle" width="48%">
+      <a href="https://github.com/mustafaelzoghby"><img src="assets/profile-frame.svg" width="430" alt="Mustafa Mahmoud" /></a>
     </td>
-    <td align="left" valign="middle" width="56%">
+    <td align="left" valign="middle" width="52%">
       <h2>Hello! 👋 I'm Mustafa Mahmoud</h2>
       <a href="https://mustafa-mahmoud.vercel.app/">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=38BDF8&width=500&height=45&lines=Full-Stack+MERN+%26+Next.js+Architect+%F0%9F%9A%80;Flutter+%26+Cross-Platform+Builder+%F0%9F%93%B1;Three.js+%26+Interactive+3D+Web+%F0%9F%95%B8%EF%B8%8F;With+Great+Code+Comes+Great+Responsibility+%E2%9A%A1" alt="Typing SVG" />
