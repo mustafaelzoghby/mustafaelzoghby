@@ -1,0 +1,162 @@
+[
+  {
+    "id": "p1",
+    "title": "Stack Detective",
+    "topic": "Stack",
+    "difficulty": "Easy",
+    "points": 10,
+    "question": "Start with an empty stack. Do: push(1), push(2), push(3), pop(), push(4), pop(), pop(). What element is at the top of the stack now?",
+    "options": ["1", "2", "3", "4"],
+    "answers": ["1"],
+    "hints": [
+      "A stack is LIFO: the last element pushed is the first one popped.",
+      "Trace step-by-step: after push(3) and pop(), the stack holds [1, 2].",
+      "push(4) then two pops removes 4 and 2, leaving a single element."
+    ],
+    "explanation": "[1] -> [1,2] -> [1,2,3] -> pop 3 -> [1,2] -> push 4 -> [1,2,4] -> pop 4 -> [1,2] -> pop 2 -> [1]. The top is 1."
+  },
+  {
+    "id": "p2",
+    "title": "Queue Shuffle",
+    "topic": "Queue",
+    "difficulty": "Easy",
+    "points": 10,
+    "question": "Start with an empty queue. Do: enqueue(5), enqueue(8), enqueue(2), dequeue(), enqueue(9), dequeue(). What element is at the front of the queue now?",
+    "options": ["2", "5", "8", "9"],
+    "answers": ["2"],
+    "hints": [
+      "A queue is FIFO: the first element in is the first one out.",
+      "dequeue() removes from the front; enqueue() adds at the back.",
+      "After the first dequeue(), the queue is [8, 2]."
+    ],
+    "explanation": "[5] -> [5,8] -> [5,8,2] -> dequeue 5 -> [8,2] -> enqueue 9 -> [8,2,9] -> dequeue 8 -> [2,9]. The front is 2."
+  },
+  {
+    "id": "p3",
+    "title": "Event Loop Order",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "points": 15,
+    "question": "In JavaScript, what gets logged LAST: console.log('A'), setTimeout(() => log('B'), 0), Promise.resolve().then(() => log('C')), console.log('D')?",
+    "options": ["A", "B", "C", "D"],
+    "answers": ["B"],
+    "hints": [
+      "Synchronous logs execute first on the call stack.",
+      "Microtasks (Promise.then) run before macrotasks (setTimeout).",
+      "So the order is sync -> microtask -> macrotask."
+    ],
+    "explanation": "Synchronous code logs A, D first, then the Promise microtask logs C, and finally the setTimeout macrotask logs B."
+  },
+  {
+    "id": "p4",
+    "title": "Binary Search Bounds",
+    "topic": "Algorithms",
+    "difficulty": "Easy",
+    "points": 10,
+    "question": "At most how many comparisons does binary search need to find a target in a sorted array of 1,024 elements?",
+    "options": ["10", "11", "32", "512"],
+    "answers": ["10", "11"],
+    "hints": [
+      "Each comparison cuts the search space roughly in half.",
+      "1024 equals 2^10.",
+      "log2(1024) = 10 iterations (or 11 depending on <= vs < check)."
+    ],
+    "explanation": "Since 2^10 = 1024, halving the array takes at most ~10 steps (O(log n))."
+  },
+  {
+    "id": "p5",
+    "title": "Sliding Window Max",
+    "topic": "Two Pointers",
+    "difficulty": "Medium",
+    "points": 15,
+    "question": "Given array [2, 1, 5, 1, 3, 2] and window size k = 3, what is the maximum sum of any contiguous subarray of size 3?",
+    "options": ["7", "8", "9", "10"],
+    "answers": ["9"],
+    "hints": [
+      "Check each window of 3 consecutive numbers.",
+      "Window [2,1,5] = 8, [1,5,1] = 7, [5,1,3] = 9, [1,3,2] = 6.",
+      "Take the largest of those four sums."
+    ],
+    "explanation": "The contiguous subarray [5, 1, 3] gives the maximum sum 5 + 1 + 3 = 9 in O(n) time."
+  },
+  {
+    "id": "p6",
+    "title": "XOR Twin Finder",
+    "topic": "Bit Manipulation",
+    "difficulty": "Easy",
+    "points": 10,
+    "question": "In [4, 1, 2, 1, 2], every number appears twice except one. What is 4 ^ 1 ^ 2 ^ 1 ^ 2?",
+    "options": ["0", "1", "2", "4"],
+    "answers": ["4"],
+    "hints": [
+      "XORing any number with itself gives 0 (x ^ x = 0).",
+      "XOR is commutative and associative, so pairs cancel out.",
+      "Only the unique element remains."
+    ],
+    "explanation": "(1 ^ 1) = 0 and (2 ^ 2) = 0, so 4 ^ 0 ^ 0 = 4 in O(n) time and O(1) space."
+  },
+  {
+    "id": "p7",
+    "title": "Rate Limiter Window",
+    "topic": "System Design",
+    "difficulty": "Medium",
+    "points": 15,
+    "question": "Which algorithm smooths out traffic bursts at fixed-minute boundaries while keeping constant memory per user?",
+    "options": ["Token Bucket", "Fixed Window Counter", "Bubble Sort", "Round Robin DNS"],
+    "answers": ["Token Bucket"],
+    "hints": [
+      "Fixed Window Counter suffers from 2x boundary spikes.",
+      "This algorithm refills tokens at a steady rate up to a cap.",
+      "Each incoming request consumes one token."
+    ],
+    "explanation": "Token Bucket stores only token count + last refill timestamp per user, allowing controlled bursts without fixed-boundary spikes."
+  },
+  {
+    "id": "p8",
+    "title": "React Re-Render Trap",
+    "topic": "React & Next.js",
+    "difficulty": "Medium",
+    "points": 15,
+    "question": "A parent component passes an inline arrow function onClick={() => save()} to a React.memo child. What happens when the parent re-renders?",
+    "options": ["Child skips render", "Child re-renders", "React throws error", "State resets"],
+    "answers": ["Child re-renders"],
+    "hints": [
+      "React.memo does a shallow comparison of props using Object.is.",
+      "An inline arrow function creates a new function reference on every render.",
+      "New reference !== previous reference unless wrapped in useCallback."
+    ],
+    "explanation": "Every parent render creates a fresh function reference, so shallow prop comparison fails and React.memo still re-renders the child."
+  },
+  {
+    "id": "p9",
+    "title": "Balanced Brackets",
+    "topic": "DSA",
+    "difficulty": "Easy",
+    "points": 10,
+    "question": "Which data structure checks whether nested brackets like {[()()]} are valid in a single O(n) pass?",
+    "options": ["Stack", "Queue", "Min-Heap", "Trie"],
+    "answers": ["Stack"],
+    "hints": [
+      "The most recently opened bracket must be closed first.",
+      "That matches Last-In, First-Out behavior.",
+      "Push opening brackets, pop and match on closing brackets."
+    ],
+    "explanation": "A Stack tracks open brackets in LIFO order so each closing bracket matches the latest unclosed opener in O(n) time."
+  },
+  {
+    "id": "p10",
+    "title": "Consistent Hashing",
+    "topic": "System Design",
+    "difficulty": "Hard",
+    "points": 20,
+    "question": "In a distributed cache with N nodes, roughly what fraction of keys must be remapped when 1 node is added using Consistent Hashing?",
+    "options": ["1/N", "1/2", "N-1/N", "100%"],
+    "answers": ["1/N"],
+    "hints": [
+      "Regular modulo hashing (hash(k) % N) remaps almost all keys.",
+      "Consistent hashing places nodes and keys on a hash ring.",
+      "Only keys between the new node and its predecessor move."
+    ],
+    "explanation": "Consistent hashing only redistributes roughly K/N keys (1/N of the keyspace) instead of nearly all keys."
+  }
+]

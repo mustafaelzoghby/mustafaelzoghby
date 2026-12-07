@@ -1,21 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" fill="none">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050508"/>
-      <stop offset="50%" stop-color="#110912"/>
-      <stop offset="100%" stop-color="#050508"/>
+      <stop offset="50%" stop-color="#110918"/>
+      <stop offset="100%" stop-color="#061224"/>
     </linearGradient>
     <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#a855f7"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1200" height="170" rx="18"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="150" rx="18" fill="url(#fBg)"/>
-  <rect x="1" y="1" width="1198" height="148" rx="17" stroke="url(#fBorder)" stroke-opacity="0.4" stroke-width="1.5"/>
-  <text x="600" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="900" fill="#f8fafc" letter-spacing="1.5">
-    &quot;WITH GREAT CODE COMES GREAT RESPONSIBILITY.&quot;
-  </text>
-  <text x="600" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#fca5a5" letter-spacing="2">
-    SPIDER-DEV // MUSTAFA MAHMOUD · CAIRO, EGYPT · MUSTAFAELZOGHBY7@GMAIL.COM
-  </text>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="170" fill="url(#fBg)"/>
+
+    <!-- Inverted Layered Waves (Prachiverma44 footer style in Spider-Dev palette) -->
+    <g transform="translate(0,170) scale(1,-1)">
+      <path d="M0,115 Q150,82 300,115 T600,115 T900,115 T1200,115 T1500,115 T1800,115 T2100,115 T2400,115 L2400,170 L0,170 Z" fill="#38bdf8" fill-opacity="0.14">
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-600,0" dur="14s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0,126 Q150,92 300,126 T600,126 T900,126 T1200,126 T1500,126 T1800,126 T2100,126 T2400,126 L2400,170 L0,170 Z" fill="#a855f7" fill-opacity="0.18">
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-600,0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0,136 Q150,104 300,136 T600,136 T900,136 T1200,136 T1500,136 T1800,136 T2100,136 T2400,136 L2400,170 L0,170 Z" fill="#ef4444" fill-opacity="0.22">
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-600,0" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <text x="600" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="900" fill="#f8fafc" letter-spacing="1.5">
+      &quot;WITH GREAT CODE COMES GREAT RESPONSIBILITY.&quot;
+    </text>
+    <text x="600" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#fca5a5" letter-spacing="2">
+      SPIDER-DEV // MUSTAFA MAHMOUD · CAIRO, EGYPT · MUSTAFAELZOGHBY7@GMAIL.COM
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="168" rx="17" stroke="url(#fBorder)" stroke-opacity="0.45" stroke-width="1.5"/>
 </svg>

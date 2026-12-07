@@ -2,15 +2,23 @@
   <defs>
     <linearGradient id="webLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ef4444" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#ef4444" stop-opacity="0.8"/>
+      <stop offset="30%" stop-color="#ef4444" stop-opacity="0.85"/>
       <stop offset="50%" stop-color="#f8fafc" stop-opacity="0.95"/>
-      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <line x1="20" y1="20" x2="1180" y2="20" stroke="url(#webLine)" stroke-width="1.6"/>
+  <line x1="20" y1="20" x2="1180" y2="20" stroke="url(#pulseGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="140 1060">
+    <animate attributeName="stroke-dashoffset" from="1200" to="-1200" dur="4.5s" repeatCount="indefinite"/>
+  </line>
   <circle cx="600" cy="20" r="10" fill="#050508" stroke="#ef4444" stroke-width="1.5"/>
   <circle cx="600" cy="20" r="4" fill="#ef4444">
-    <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="3.5;6;3.5" dur="2s" repeatCount="indefinite"/>
   </circle>
 </svg>

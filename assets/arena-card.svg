@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="402" viewBox="0 0 900 402" font-family="'Segoe UI', Roboto, Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/><stop offset="50%" stop-color="#a855f7"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e18"/><stop offset="100%" stop-color="#050508"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="894" height="396" rx="22" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="3" y="3" width="894" height="396" rx="22" fill="none" stroke="url(#bd)" stroke-width="1.5" stroke-opacity="0.4"/>
+  <rect x="3" y="3" width="894" height="396" rx="22" fill="none" stroke="url(#bd)" stroke-width="4" stroke-linecap="round" stroke-dasharray="407 2135">
+    <animate attributeName="stroke-dashoffset" from="0" to="-2542" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="48" cy="52" r="6" fill="#ef4444"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="64" y="58" font-size="14" font-weight="700" letter-spacing="2" fill="#94a3b8">LIVE  ·  SPIDER-DEV DAILY CHALLENGE</text>
+  <text x="860" y="58" text-anchor="end" font-size="14" font-weight="700" letter-spacing="1" fill="#94a3b8">MISSION 1 / 10</text>
+
+  <text x="40" y="104" font-size="35" font-weight="800" fill="#f8fafc">Stack Detective</text>
+  <rect x="40" y="118" width="74" height="28" rx="14" fill="#0c2d48" fill-opacity="1"/><text x="77" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#38bdf8">Stack</text>
+  <rect x="124" y="118" width="65" height="28" rx="14" fill="#22c55e" fill-opacity="0.2"/><text x="156.5" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#22c55e">Easy</text>
+  <rect x="199" y="118" width="92" height="28" rx="14" fill="#3b1d5e" fill-opacity="1"/><text x="245" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#d8b4fe">+10 pts</text>
+
+  <line x1="40" y1="166" x2="860" y2="166" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="40" y="186" width="5" height="96" rx="2.5" fill="url(#bd)"/>
+  <text x="64" y="212" font-size="22" fill="#e2e8f0">Start with an empty stack. Do: push(1), push(2), push(3),</text>
+  <text x="64" y="246" font-size="22" fill="#e2e8f0">pop(), push(4), pop(), pop(). What element is at the top of</text>
+  <text x="64" y="280" font-size="22" fill="#e2e8f0">the stack now?</text>
+
+  <circle cx="48" cy="352" r="8" fill="#38bdf8"><animate attributeName="r" values="7;11;7" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="74" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="100" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="126" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="152" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="178" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="204" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="230" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="256" cy="352" r="5.5" fill="#1e293b"/>
+  <circle cx="282" cy="352" r="5.5" fill="#1e293b"/>
+  <text x="860" y="358" text-anchor="end" font-size="16" font-weight="700" fill="#38bdf8">Pick an option below  ▼</text>
+</svg>

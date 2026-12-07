@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="358" viewBox="0 0 900 358" font-family="'Segoe UI', Roboto, Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/><stop offset="50%" stop-color="#a855f7"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e18"/><stop offset="100%" stop-color="#050508"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="3" y="3" width="894" height="352" rx="22" fill="url(#bg)" stroke="url(#bd)" stroke-width="2.5"/>
+  <text x="40" y="58" font-size="30" font-weight="800" fill="#f8fafc">🏆 Spider-Dev Hall of Fame</text>
+  <text x="40" y="86" font-size="15" fill="#94a3b8">0 solvers  ·  0 correct answers  ·  daily puzzles, points &amp; streaks</text>
+  <rect x="30" y="122" width="840" height="90" rx="14" fill="#0f172a" stroke="#1e293b"/>
+  <text x="450" y="174" text-anchor="middle" font-size="20" font-weight="700" fill="#94a3b8">No solvers on the leaderboard yet — claim the #1 spot today! 🕷️</text>
+  <text x="40" y="248" font-size="14" font-weight="700" letter-spacing="1.5" fill="#94a3b8">SOLVED TODAY (0)</text>
+  <text x="40" y="300" font-size="17" fill="#64748b">Nobody yet today. Be the first! 🚀</text>
+</svg>
